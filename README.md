@@ -64,8 +64,8 @@ which bwcli
 
 Add a sudoers rule (replace path and username if different):
 ```bash
-# For user kali with bwcli at /usr/bin/bwcli:
-echo "kali ALL=(ALL) NOPASSWD: /usr/bin/bwcli" | sudo tee /etc/sudoers.d/redis2github-bwcli
+# For user ubuntu with bwcli at /usr/bin/bwcli:
+echo "ubuntu ALL=(ALL) NOPASSWD: /usr/bin/bwcli" | sudo tee /etc/sudoers.d/redis2github-bwcli
 sudo chmod 440 /etc/sudoers.d/redis2github-bwcli
 ```
 
